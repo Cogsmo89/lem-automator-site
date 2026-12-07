@@ -42,7 +42,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=20261104" />
+<link rel="stylesheet" href="styles.css?v=20261204" />
+<link rel="stylesheet" href="roi.css?v=20261204" />
+<link rel="alternate" type="application/rss+xml" title="Lem Automator insights" href="/blog/feed.xml" />
 <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 
 <script type="application/ld+json">
@@ -442,6 +444,8 @@
     <a href="#stack">Stack</a>
     <a href="#certifications">Certifications</a>
     <a href="#reviews">Reviews</a>
+    <a href="/blog">Blog</a>
+    <a href="/templates">Templates</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -604,7 +608,7 @@
       </div>
       <h3>AI Chatbots &amp; RAG</h3>
       <p>Chat agents that qualify leads and answer with your real business data, not hallucinations.</p>
-      <ul><li>OpenAI / Claude / Gemini</li><li>Vector + RAG pipelines</li><li>CRM hand‑off</li></ul>
+      <ul><li>OpenAI / Claude / Gemini</li><li>Vector + RAG pipelines</li><li>CRM hand‑off</li><li><a href="/claude">Claude specialist page</a></li><li><a href="/ai">AI automation expert page</a></li></ul>
     </article>
 
     <article class="card glass tilt" data-reveal>
@@ -710,10 +714,10 @@
   </div>
 
   <div class="stack-grid">
-    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/n8n.webp" alt="n8n" loading="lazy" width="500" height="250" /><b>n8n</b><span>Self‑hosted automations</span></div>
-    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/make.png" alt="Make.com" loading="lazy" width="500" height="103" /><b>Make.com</b><span>Visual scenario builder</span></div>
-    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/zapier.png" alt="Zapier" loading="lazy" width="500" height="229" /><b>Zapier</b><span>Quick integrations</span></div>
-    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/ghl.png" alt="GoHighLevel" loading="lazy" width="500" height="500" /><b>GoHighLevel</b><span>CRM &amp; funnels</span></div>
+    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/n8n.webp" alt="n8n" loading="lazy" width="500" height="250" /><a href="/n8n"><b>n8n</b></a><span>Self‑hosted automations</span></div>
+    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/make.png" alt="Make.com" loading="lazy" width="500" height="103" /><a href="/make"><b>Make.com</b></a><span>Visual scenario builder</span></div>
+    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/zapier.png" alt="Zapier" loading="lazy" width="500" height="229" /><a href="/zapier"><b>Zapier</b></a><span>Quick integrations</span></div>
+    <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/ghl.png" alt="GoHighLevel" loading="lazy" width="500" height="500" /><a href="/gohighlevel"><b>GoHighLevel</b></a><span>CRM &amp; funnels</span></div>
     <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/claude.png" alt="Claude" loading="lazy" width="500" height="107" /><b>Claude</b><span>AI dev &amp; agents</span></div>
     <div class="chip glass" data-reveal><span class="chip-mono">⬡</span><b>Hermes AI</b><span>AI agent expert</span></div>
     <div class="chip glass" data-reveal><img class="chip-logo" src="images/tools/openclaw.png" alt="OpenClaw" loading="lazy" width="500" height="101" /><b>OpenClaw</b><span>Expert builder</span></div>
@@ -724,6 +728,7 @@
     <div class="chip glass" data-reveal><span class="chip-mono">$</span><b>Stripe</b><span>Payments</span></div>
     <div class="chip glass" data-reveal><span class="chip-mono">▦</span><b>Airtable</b><span>Ops databases</span></div>
   </div>
+  <p class="muted" style="margin-top:18px">Want starter workflows? <a href="/templates">Browse the templates</a>. Building with Claude? <a href="/claude">See the Claude specialist page</a>.</p>
 </section>
 
 <section id="certifications" class="section">
@@ -811,34 +816,88 @@
   <div class="section-head" data-reveal>
     <span class="eyebrow">Selected work</span>
     <h2>What a typical engagement looks like.</h2>
-    <p>Sample outcomes from past projects — full case studies on request.</p>
+    <p>Sample builds from past projects. <a href="/work">Read the case studies</a>.</p>
   </div>
 
   <div class="work-grid">
-    <article class="work glass" data-reveal>
+    <a class="work glass" href="/work/ai-lead-qualifier.html" data-reveal>
       <div class="work-tag">Lead Ops</div>
       <h3>AI lead qualifier with CRM hand‑off</h3>
       <p>Inbound web leads triaged by an AI agent, scored, then pushed into GHL with a booked meeting.</p>
       <div class="work-meta"><span>n8n</span><span>OpenAI</span><span>GoHighLevel</span></div>
-    </article>
-    <article class="work glass" data-reveal>
+    </a>
+    <a class="work glass" href="/work/voice-booking-agent.html" data-reveal>
       <div class="work-tag">Voice AI</div>
       <h3>24/7 booking voice agent</h3>
       <p>Outbound + inbound voice agent that books, reschedules and confirms appointments end‑to‑end.</p>
       <div class="work-meta"><span>VAPI</span><span>Twilio</span><span>Make.com</span></div>
-    </article>
-    <article class="work glass" data-reveal>
+    </a>
+    <a class="work glass" href="/work/rag-knowledge-assistant.html" data-reveal>
       <div class="work-tag">RAG</div>
       <h3>Internal knowledge assistant</h3>
       <p>Private RAG over SOPs and product data so the team gets answers in seconds, not hours.</p>
       <div class="work-meta"><span>Supabase</span><span>OpenAI</span><span>n8n</span></div>
-    </article>
-    <article class="work glass" data-reveal>
+    </a>
+    <a class="work glass" href="/work/content-engine.html" data-reveal>
       <div class="work-tag">Content</div>
       <h3>Auto‑publishing content engine</h3>
       <p>From raw long‑form video to clipped Shorts, captions and multi‑platform scheduling — hands free.</p>
       <div class="work-meta"><span>Make.com</span><span>Premiere</span><span>Buffer</span></div>
-    </article>
+    </a>
+  </div>
+</section>
+
+<section id="roi" class="section" aria-labelledby="roi-title">
+  <div class="section-head" data-reveal>
+    <span class="eyebrow">Time-saved calculator</span>
+    <h2 id="roi-title">What could automation give back?</h2>
+    <p>Put in your own numbers. This is a rough estimate, not a quote.</p>
+  </div>
+  <div class="roi-wrap" data-reveal>
+    <form class="roi-card roi-form glass" onsubmit="return false" novalidate aria-label="Calculator inputs">
+      <div class="roi-row">
+        <label for="roi-tasks">Repetitive tasks or processes</label>
+        <input id="roi-tasks" type="number" inputmode="numeric" min="0" max="1000" step="1" value="5" />
+      </div>
+      <div class="roi-row">
+        <label for="roi-hours">Hours per week spent on them (whole team)</label>
+        <input id="roi-hours" type="number" inputmode="decimal" min="0" max="2000" step="0.5" value="10" />
+      </div>
+      <div class="roi-row">
+        <label for="roi-rate">Team hourly cost</label>
+        <div class="roi-pair">
+          <input id="roi-rate" type="number" inputmode="decimal" min="0" max="100000" step="1" value="25" />
+          <select id="roi-cur" aria-label="Currency">
+            <option value="USD" selected>USD</option>
+            <option value="PHP">PHP</option>
+            <option value="AUD">AUD</option>
+            <option value="GBP">GBP</option>
+            <option value="EUR">EUR</option>
+          </select>
+        </div>
+      </div>
+      <div class="roi-row">
+        <div class="roi-lab"><label for="roi-pct">Estimated % automatable</label><output id="roi-pct-out" for="roi-pct">70%</output></div>
+        <input id="roi-pct" type="range" min="0" max="100" step="5" value="70" />
+      </div>
+      <div class="roi-row">
+        <label for="roi-budget">Project budget in mind <span class="muted">(optional, same currency)</span></label>
+        <input id="roi-budget" type="number" inputmode="decimal" min="0" max="100000000" step="100" placeholder="0" />
+      </div>
+    </form>
+
+    <div class="roi-card roi-results glass" role="region" aria-label="Estimated results">
+      <dl>
+        <div><dt>Hours saved / week</dt><dd id="roi-out-wk">0</dd></div>
+        <div><dt>Hours saved / month</dt><dd id="roi-out-mo">0</dd></div>
+        <div><dt>Hours saved / year</dt><dd id="roi-out-yr">0</dd></div>
+        <div><dt>Cost saved / month</dt><dd id="roi-out-cmo">0</dd></div>
+        <div><dt>Cost saved / year</dt><dd id="roi-out-cyr">0</dd></div>
+      </dl>
+      <p class="roi-note" id="roi-out-note" aria-live="polite" aria-atomic="true"></p>
+      <p class="roi-disclaimer">Estimate only. Real savings depend on your processes, tools and how much of the work can safely be automated. I confirm numbers after a short discovery call.</p>
+      <a href="#contact" id="roi-cta" class="btn btn-primary">Talk through these numbers →</a>
+    </div>
   </div>
 </section>
 
@@ -994,7 +1053,7 @@
   <div class="section-head" data-reveal>
     <span class="eyebrow">Reviews</span>
     <h2>What clients say after the automation goes live.</h2>
-    <p>A few words from teams I've worked with — full case studies on request.</p>
+    <p>A few words from teams I've worked with. See the <a href="/work">case studies</a>.</p>
   </div>
 
   <div class="reviews-grid">
@@ -1346,7 +1405,7 @@
         <label for="phone">Phone <small>(optional)</small></label>
       </div>
       <div class="field">
-        <textarea id="message" name="message" rows="5" required></textarea>
+        <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
         <label for="message">What do you want to automate?</label>
       </div>
       <!-- Turnstile mounts here, but only if the server reports a site key. -->
@@ -1372,6 +1431,15 @@
       <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
+      <a href="/blog">Blog</a>
+      <a href="/work">Case studies</a>
+      <a href="/templates">Templates</a>
+      <a href="/claude">Claude</a>
+      <a href="/ai">AI</a>
+      <a href="/n8n">n8n</a>
+      <a href="/make">Make</a>
+      <a href="/zapier">Zapier</a>
+      <a href="/gohighlevel">GoHighLevel</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
       <a href="cookies.html">Cookies</a>
@@ -1391,6 +1459,7 @@
 </a>
 <a href="#top" class="to-top glass" aria-label="Back to top">↑</a>
 
-<script src="script.js?v=20261104" defer></script>
+<script src="script.js?v=20261204" defer></script>
+<script src="roi.js?v=20261204" defer></script>
 </body>
 </html>

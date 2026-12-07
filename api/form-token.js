@@ -2,7 +2,7 @@
 // Also reports the Turnstile site key, so enabling the widget is purely an
 // environment-variable change with no edit to the markup.
 
-const { originAllowed, issueToken, rateLimit, clientIp } = require('./_lib/guard');
+const { originAllowed, issueToken, rateLimit, clientIp, ipPrefix } = require('./_lib/guard');
 
 module.exports = async (req, res) => {
   if (req.method !== 'GET') {
@@ -15,7 +15,7 @@ module.exports = async (req, res) => {
   }
 
   // Cheap to mint, but not free — cap how fast one address can stockpile them.
-  const limit = rateLimit(`token:${clientIp(req)}`, 30, 10 * 60 * 1000);
+  const limit = rateLimit(`token:${ipPrefix(clientIp(req))}`, 30, 10 * 60 * 1000);
   if (!limit.ok) {
     res.setHeader('Retry-After', String(limit.retryAfter));
     return res.status(429).json({ error: 'Too many requests.' });

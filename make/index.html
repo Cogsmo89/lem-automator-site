@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0b14" />
+  <title>Make.com expert: scenarios, routers, data stores and error handling | Lem Automator</title>
+  <meta name="description" content="Independent Make.com specialist in Cebu, PH. I build scenarios with routers, iterators and aggregators, data stores and error handlers, designed to keep operation use down. Make Intermediate Certification." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://lemautomator.work/make" />
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=20261204" />
+  <link rel="stylesheet" href="/pages.css?v=20261204" />
+  <link rel="stylesheet" href="/claude/claude.css?v=20261207" />
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Lem Automator" />
+  <meta property="og:title" content="Make.com expert: scenarios, routers, data stores and error handling | Lem Automator" />
+  <meta property="og:description" content="Independent Make.com specialist in Cebu, PH. I build scenarios with routers, iterators and aggregators, data stores and error handlers, designed to keep operation use down. Make Intermediate Certification." />
+  <meta property="og:url" content="https://lemautomator.work/make" />
+  <meta property="og:image" content="https://lemautomator.work/images/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://lemautomator.work/images/og-card.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://lemautomator.work/make#service","name":"Make.com specialist services","serviceType":"Make.com scenario design, data stores, error handling and operations-efficient automation","description":"Independent Make.com specialist in Cebu, PH. I build scenarios with routers, iterators and aggregators, data stores and error handlers, designed to keep operation use down. Make Intermediate Certification.","url":"https://lemautomator.work/make","areaServed":"Worldwide","provider":{"@id":"https://lemautomator.work/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lemautomator.work/"},{"@type":"ListItem","position":2,"name":"Make.com","item":"https://lemautomator.work/make"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Make.com cheaper than Zapier or n8n?","acceptedAnswer":{"@type":"Answer","text":"It depends on your numbers. Make bills on credits, historically called operations, that modules use as they run, so loops over many records add up. Plans and limits change, so check Make's current pricing. In the audit I estimate runs per month and modules per run and compare tools on your own volume."}},{"@type":"Question","name":"What counts as an operation or credit in Make?","acceptedAnswer":{"@type":"Answer","text":"In general, each module that runs in a scenario uses one. An iterator that splits a list into 100 items makes the modules after it run 100 times. Details and limits change, so check Make's documentation. Aggregators, filters and early exits are the usual ways I cut usage."}},{"@type":"Question","name":"Can you fix or take over a scenario someone else built?","acceptedAnswer":{"@type":"Answer","text":"Yes, usually. I review the scenario, check how it handles failures and where it spends operations, and tell you what to change before I touch it. If it is cleaner to rebuild a part, I say so and explain why."}},{"@type":"Question","name":"What happens when a Make scenario fails?","acceptedAnswer":{"@type":"Answer","text":"It depends on how it is built. I add error handlers on the modules most likely to fail, such as API calls, so a bad record is logged or retried instead of stopping the whole run. Some failures still need a person, so I set up a way for you to see them."}},{"@type":"Question","name":"Are you affiliated with Make?","acceptedAnswer":{"@type":"Answer","text":"No. I am an independent specialist. I hold the Make Intermediate Certification from Make Academy, and I am not endorsed by or partnered with Make or Celonis."}}]}]}</script>
+</head>
+<body>
+  <div class="bg">
+    <div class="grid"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+    <div class="noise"></div>
+  </div>
+  <header class="nav glass">
+    <a href="/" class="brand" aria-label="Lem Automator home">
+      <img src="/images/logo.png" alt="LemAutomator" class="brand-logo" width="718" height="200" />
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#services">Services</a>
+      <a href="/#about">About</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/blog">Blog</a>
+      <a href="/templates">Templates</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <a href="/#book" class="btn btn-primary nav-cta">Book a meeting →</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top" class="page">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Make.com</li></ol></nav>
+    <header class="page-hero">
+      <p class="eyebrow">Make.com specialist</p>
+      <h1>I build Make.com scenarios that <span class="grad">stay readable and watch their operations.</span></h1>
+      <p class="lede">For owners and teams who want a Make.com scenario built, fixed or tidied. I handle the branching, the data reshaping and the failure cases, and I keep an eye on how many operations each run uses.</p>
+      <p class="hero-actions"><a href="/#book" class="btn btn-primary">Book a meeting →</a> <a href="/#contact" class="btn btn-ghost">Send a message</a></p>
+    </header>
+
+    <section aria-labelledby="build-h">
+      <h2 id="build-h">What I build with Make.com</h2>
+      <ul class="card-grid">
+        <li>
+          <article class="card-link glass">
+            <h3>Routers and multi-branch scenarios</h3>
+            <p>One trigger, several outcomes. A router sends each record down the right path, such as new customer, existing customer or reject.</p>
+            <ul class="prose-list"><li>Branches with clear filters and labels</li><li>A fallback route so nothing is dropped</li><li>Layout another person can read</li></ul>
+          </article>
+        </li>
+        <li>
+          <article class="card-link glass">
+            <h3>Iterators and aggregators</h3>
+            <p>Splitting a list into single items, working on each, then collecting the results into one row, email or API call.</p>
+            <ul class="prose-list"><li>Line items processed one by one</li><li>Results gathered into a single summary</li><li>Batch steps that avoid needless runs</li></ul>
+          </article>
+        </li>
+        <li>
+          <article class="card-link glass">
+            <h3>Data stores</h3>
+            <p>Make data stores hold small amounts of state between runs, such as IDs already handled, counters and lookup tables.</p>
+            <ul class="prose-list"><li>Duplicate checks before a record is created</li><li>Lookups that replace repeated API calls</li><li>State a scenario can read on its next run</li></ul>
+          </article>
+        </li>
+        <li>
+          <article class="card-link glass">
+            <h3>Operations-efficient design</h3>
+            <p>Each module that runs uses credits, so layout matters. I filter early, aggregate where I can and avoid loops that do not need to exist.</p>
+            <ul class="prose-list"><li>Filters placed before expensive modules</li><li>Fewer modules per run where the job allows</li><li>An estimate of usage before you scale up</li></ul>
+          </article>
+        </li>
+        <li>
+          <article class="card-link glass">
+            <h3>Error handlers and recovery</h3>
+            <p>A scenario that stops on one bad record is a problem you find days later. I add handlers where failures are likely.</p>
+            <ul class="prose-list"><li>Handlers on API and write modules</li><li>Failed items logged or retried</li><li>A way for you to see what failed</li></ul>
+          </article>
+        </li>
+        <li>
+          <article class="card-link glass">
+            <h3>Webhook-driven scenarios</h3>
+            <p>Scenarios triggered by a webhook, for example a voice agent checking a calendar mid-call or a form posting into a CRM.</p>
+            <ul class="prose-list"><li>Webhook in, structured response out</li><li>Writes to your CRM or sheet</li><li>Used with AI steps where the job needs one</li></ul>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="prose" aria-labelledby="cert-h">
+      <h2 id="cert-h">Credential</h2>
+      <p>I hold the <strong>Make Intermediate Certification</strong> from Make Academy. It covers scenario architecture, iterators and aggregators, data stores and operations-efficient design. See it with my other credentials in <a href="/#certifications">Certifications</a>.</p>
+    </section>
+
+    <section class="prose" aria-labelledby="proof-h">
+      <h2 id="proof-h">Proof</h2>
+      <p>Two case studies on this site use Make.com scenarios. In the <a href="/work/voice-booking-agent.html">24/7 booking voice agent</a>, VAPI tool calls hit Make.com webhooks to check availability, and a scenario writes the outcome to the CRM or sheet afterwards. In the <a href="/work/content-engine.html">auto-publishing content engine</a>, a scenario is triggered by a finished video and collects clips and captions into a review sheet before anything is scheduled. Browse <a href="/work">all case studies</a>.</p>
+      <p>For the tool-choice side, read <a href="/blog/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier: how to choose</a>.</p>
+      <p><span class="todo">[TODO: client result with Make.com, e.g. operations saved or hours saved, once Lem confirms a real figure]</span><!-- TODO(lem): add one real, approved Make.com client outcome (or quote) here. Do not invent. --></p>
+    </section>
+
+    <section class="prose" aria-labelledby="pick-h">
+      <h2 id="pick-h">When Make.com fits, and when something else does</h2>
+      <p>Make fits when a flow has branches, lists to loop over or data to reshape, and you or your client want to see the logic on a visual canvas. It is hosted only, so someone else runs the servers. The learning curve is steeper than Zapier.</p>
+      <p>If your job is simpler or more locked down, look elsewhere. For a short, linear flow your team will edit themselves, <a href="/zapier">Zapier</a> is simpler. If data must stay on your own server, or the build leans on custom code and AI agents, look at <a href="/n8n">n8n</a>. If the work is CRM, pipelines and follow-up inside one platform, <a href="/gohighlevel">GoHighLevel</a> may cover it. Make scenarios can also call AI models, see <a href="/ai">AI</a> and <a href="/claude">Claude</a>. I will tell you which tool I would pick, and mixing tools is fine.</p>
+    </section>
+
+    <!-- TODO(lem): confirm process wording matches how Make engagements run -->
+    <section class="prose" aria-labelledby="how-h">
+      <h2 id="how-h">How an engagement works</h2>
+      <ol><li><strong>Audit.</strong> A free 30-minute call. We look at the task, the tools involved and where Make.com helps and where it does not. You leave with 2-3 quick wins and a view of whether the project makes sense.</li><li><strong>Build.</strong> I build one scenario at a time and run it on sample records before it goes live.</li><li><strong>Hand-off.</strong> You get a walkthrough of how the scenarios work.</li></ol>
+    </section>
+
+    <section class="prose" aria-labelledby="faq-h">
+      <h2 id="faq-h">Questions</h2>
+      <h3>Is Make.com cheaper than Zapier or n8n?</h3><p>It depends on your numbers. Make bills on credits, historically called operations, that modules use as they run, so loops over many records add up. Plans and limits change, so check Make&#x27;s current pricing. In the audit I estimate runs per month and modules per run and compare tools on your own volume.</p><h3>What counts as an operation or credit in Make?</h3><p>In general, each module that runs in a scenario uses one. An iterator that splits a list into 100 items makes the modules after it run 100 times. Details and limits change, so check Make&#x27;s documentation. Aggregators, filters and early exits are the usual ways I cut usage.</p><h3>Can you fix or take over a scenario someone else built?</h3><p>Yes, usually. I review the scenario, check how it handles failures and where it spends operations, and tell you what to change before I touch it. If it is cleaner to rebuild a part, I say so and explain why.</p><h3>What happens when a Make scenario fails?</h3><p>It depends on how it is built. I add error handlers on the modules most likely to fail, such as API calls, so a bad record is logged or retried instead of stopping the whole run. Some failures still need a person, so I set up a way for you to see them.</p><h3>Are you affiliated with Make?</h3><p>No. I am an independent specialist. I hold the Make Intermediate Certification from Make Academy, and I am not endorsed by or partnered with Make or Celonis.</p>
+    </section>
+
+    <section class="cta-band glass">
+      <div>
+        <h2>Got a Make.com scenario to build or fix?</h2>
+        <p class="muted">Start with a free 30-minute audit call.</p>
+      </div>
+      <a href="/#book" class="btn btn-primary">Book a meeting →</a>
+    </section>
+    <p class="muted fineprint">Independent specialist. Not affiliated with or endorsed by Make or Celonis. Make is a trademark of Celonis.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <img src="/images/logo.png" alt="LemAutomator" class="brand-logo" width="718" height="200" />
+      </div>
+      <p class="muted">© <span id="year"></span> Lemuel Duyag · Lemuel Devsigns. All rights reserved.</p>
+      <div class="foot-links">
+        <a href="/#services">Services</a>
+        <a href="/#about">About</a>
+        <a href="/blog">Blog</a>
+        <a href="/work">Case studies</a>
+        <a href="/templates">Templates</a>
+        <a href="/claude">Claude</a>
+        <a href="/ai">AI</a>
+        <a href="/n8n">n8n</a>
+        <a href="/make" aria-current="page">Make</a>
+        <a href="/zapier">Zapier</a>
+        <a href="/gohighlevel">GoHighLevel</a>
+        <a href="/#contact">Contact</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/cookies.html">Cookies</a>
+        <span class="foot-sep">·</span>
+        <a href="https://www.facebook.com/raymond.penyafort.3" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        <a href="https://x.com/lemuelduyag1" target="_blank" rel="noopener" aria-label="X">X</a>
+        <a href="https://www.instagram.com/lemuelcreativity/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://www.linkedin.com/in/lemuel-duyag-455935b7/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://wa.me/639099823972" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/script.js?v=20261204" defer></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<!-- DRAFT: review before publishing -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0b14" />
+  <title>n8n vs Make vs Zapier: how to choose | Lem Automator</title>
+  <meta name="description" content="A practical way to choose between n8n, Make.com and Zapier: pricing models, self-hosting, workflow complexity and when each tool is the right call." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html" />
+  <link rel="alternate" type="application/rss+xml" title="Lem Automator insights" href="https://lemautomator.work/blog/feed.xml" />
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=20261204" />
+  <link rel="stylesheet" href="/pages.css?v=20261204" />
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lem Automator" />
+  <meta property="og:title" content="n8n vs Make vs Zapier: how to choose | Lem Automator" />
+  <meta property="og:description" content="A practical way to choose between n8n, Make.com and Zapier: pricing models, self-hosting, workflow complexity and when each tool is the right call." />
+  <meta property="og:url" content="https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html" />
+  <meta property="og:image" content="https://lemautomator.work/images/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://lemautomator.work/images/og-card.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "n8n vs Make vs Zapier: how to choose",
+      "description": "A practical way to choose between n8n, Make.com and Zapier: pricing models, self-hosting, workflow complexity and when each tool is the right call.",
+      "url": "https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html",
+      "mainEntityOfPage": "https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "en",
+      "image": "https://lemautomator.work/images/og-card.jpg",
+      "keywords": "n8n, Make.com, Zapier, Tool choice",
+      "author": {"@type": "Person", "@id": "https://lemautomator.work/#lemuel", "name": "Lemuel Duyag", "url": "https://lemautomator.work/"},
+      "publisher": {"@type": "Person", "@id": "https://lemautomator.work/#lemuel", "name": "Lemuel Duyag", "url": "https://lemautomator.work/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lemautomator.work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lemautomator.work/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "n8n vs Make vs Zapier: how to choose",
+          "item": "https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="bg">
+    <div class="grid"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+    <div class="noise"></div>
+  </div>
+  <header class="nav glass">
+    <a href="/" class="brand" aria-label="Lem Automator home">
+      <img src="/images/logo.png" alt="LemAutomator" class="brand-logo" width="718" height="200" />
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#services">Services</a>
+      <a href="/#about">About</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/blog">Blog</a>
+      <a href="/templates">Templates</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <a href="/#book" class="btn btn-primary nav-cta">Book a meeting →</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <main id="top" class="page page-narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog">Blog</a></li><li aria-current="page">n8n vs Make vs Zapier: how to choose</li></ol></nav>
+    <article>
+      <header class="page-hero">
+        <p class="eyebrow">Insights</p>
+        <h1>n8n vs Make vs Zapier: how to choose</h1>
+        <p class="lede">All three can connect your apps. They differ in how they charge, how much logic they handle, and who has to maintain the result. Here is how I decide.</p>
+        <p class="page-meta">By <a href="/#about">Lemuel Duyag</a> · <time datetime="2026-12-04">December 4, 2026</time> · 8 min read · n8n · Make.com · Zapier</p>
+      </header>
+      <nav class="glass" aria-label="Table of contents" style="padding:18px 22px;margin-bottom:28px">
+        <h2 style="font-size:15px;margin:0 0 8px">On this page</h2>
+        <ol style="margin:0;padding-left:20px">
+          <li><a href="#model">Start with the pricing model</a></li>
+          <li><a href="#hosting">Self-hosting and data control</a></li>
+          <li><a href="#complexity">Workflow complexity</a></li>
+          <li><a href="#wins">When each one wins</a></li>
+          <li><a href="#checklist">A short decision checklist</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+<h2 id="model">Start with the pricing model</h2>
+<p>I will not quote price tables here because plans and limits change often. Check each vendor's pricing page before you commit. What stays stable is the unit each tool bills on, and that unit shapes your costs more than the headline price.</p>
+<ul>
+<li><strong>Zapier</strong> bills on tasks. Each successful action step in a Zap generally counts as a task, so a Zap with six action steps uses more of your allowance per run than one with two.</li>
+<li><strong>Make.com</strong> bills on credits, historically called operations. Modules in a scenario consume them as they run, so loops over many records add up quickly.</li>
+<li><strong>n8n</strong> Cloud bills on workflow executions, so a long workflow with many nodes counts as one run. If you self-host the community edition, you pay for the server rather than per run.</li>
+</ul>
+<p>The practical takeaway: estimate runs per month and steps per run, then price each tool against your own numbers. A low-volume workflow with few steps is cheap everywhere. A high-volume workflow that loops over lists is where the models diverge.</p>
+
+<h2 id="hosting">Self-hosting and data control</h2>
+<p>n8n is the only one of the three you can run on your own server. It uses a fair-code license, so read the license terms if you plan to use it inside a product you sell. Self-hosting helps when client data must stay in a specific region or network, or when volume would make per-run billing painful.</p>
+<p>It also means you own uptime, updates, backups and credential security. For a business with no technical staff, that cost is real. Make and Zapier are hosted only, which is a feature if you want someone else to keep the lights on.</p>
+
+<h2 id="complexity">Workflow complexity</h2>
+<p>Zapier is the simplest to read. A linear trigger-then-actions flow takes minutes to build and anyone on the team can follow it. Branching and looping exist, but complex logic gets awkward.</p>
+<p>Make uses a visual canvas with routers, iterators and aggregators. It handles multi-branch logic and data reshaping well, and you can see how data moves between modules. The learning curve is steeper than Zapier.</p>
+<p>n8n sits closest to a developer tool. You get code nodes, expression editing, sub-workflows, error workflows and a wide set of AI nodes for agents and retrieval. That flexibility pays off in larger builds and costs you in onboarding time for non-technical owners.</p>
+
+<h2 id="wins">When each one wins</h2>
+<h3>Zapier wins when</h3>
+<ul><li>The flow is short and linear.</li><li>The client's team will edit it themselves.</li><li>You need a specific app integration that the others lack or support less well.</li></ul>
+<h3>Make wins when</h3>
+<ul><li>You need branching, data transformation or batch processing on a visual canvas.</li><li>Cost per operation matters and the flows are moderately complex.</li><li>The client wants to see the logic without reading code.</li></ul>
+<h3>n8n wins when</h3>
+<ul><li>You need self-hosting or tight control over data.</li><li>The build includes AI agents, custom code or long multi-step workflows.</li><li>Volume is high enough that per-step billing hurts.</li></ul>
+
+<h2 id="checklist">A short decision checklist</h2>
+<ol>
+<li>Who will maintain it after launch? If the answer is "the client, with no developer", lean to Zapier or Make.</li>
+<li>Does data need to stay on infrastructure you control? If yes, n8n self-hosted.</li>
+<li>How many steps per run, and how many runs per month? Price it on each platform's own unit.</li>
+<li>Does it need loops, custom code or AI agents? Make or n8n.</li>
+<li>Is the integration you need available, and does it expose the endpoints you need? Check before you design around it.</li>
+</ol>
+<p>You can also mix them. Many of my builds use one tool for the core logic and another where a client already has automations running. Switching everything for the sake of tidiness is rarely worth the migration cost.</p>
+<p>If you are not sure which fits your case, <a href="/#book">book a short call</a> and tell me what you want to automate. I will tell you which tool I would use and why.</p>
+      </div>
+    </article>
+    <section class="section" aria-labelledby="related-h">
+      <h2 id="related-h">Related posts</h2>
+      <ul class="card-grid">
+        <li>
+          <a class="card-link glass" href="/blog/automate-lead-follow-up-gohighlevel.html">
+            <h3>Automate lead follow-up in GoHighLevel: a speed-to-lead playbook</h3>
+            <p>Most small businesses lose leads to slow replies, not bad marketing. This is the follow-up setup I build in GoHighLevel, step by step.</p>
+            <span class="card-more">Read more →</span>
+          </a>
+        </li>
+        <li>
+          <a class="card-link glass" href="/blog/when-to-use-rag.html">
+            <h3>When a RAG assistant is worth it for a small business</h3>
+            <p>Retrieval-augmented generation is useful, but it is not the first thing most small businesses should build. Here is how to tell if you need it.</p>
+            <span class="card-more">Read more →</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <aside class="cta-band glass" aria-label="Book a meeting">
+      <div>
+        <h2>Want this working in your business?</h2>
+        <p class="muted">Tell me what you want to automate and I will suggest a plan.</p>
+      </div>
+      <a href="/#book" class="btn btn-primary">Book a meeting →</a>
+    </aside>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <img src="/images/logo.png" alt="LemAutomator" class="brand-logo" width="718" height="200" />
+      </div>
+      <p class="muted">© <span id="year"></span> Lemuel Duyag · Lemuel Devsigns. All rights reserved.</p>
+      <div class="foot-links">
+        <a href="/#services">Services</a>
+        <a href="/#about">About</a>
+        <a href="/blog">Blog</a>
+        <a href="/work">Case studies</a>
+        <a href="/templates">Templates</a>
+        <a href="/claude">Claude</a>
+        <a href="/ai">AI</a>
+        <a href="/n8n">n8n</a>
+        <a href="/make">Make</a>
+        <a href="/zapier">Zapier</a>
+        <a href="/gohighlevel">GoHighLevel</a>
+        <a href="/#contact">Contact</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/cookies.html">Cookies</a>
+        <span class="foot-sep">·</span>
+        <a href="https://www.facebook.com/raymond.penyafort.3" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        <a href="https://x.com/lemuelduyag1" target="_blank" rel="noopener" aria-label="X">X</a>
+        <a href="https://www.instagram.com/lemuelcreativity/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://www.linkedin.com/in/lemuel-duyag-455935b7/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://wa.me/639099823972" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/script.js?v=20261204" defer></script>
+</body>
+</html>

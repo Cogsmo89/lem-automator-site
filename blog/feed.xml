@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lem Automator Insights</title>
+    <link>https://lemautomator.work/blog</link>
+    <description>Practical notes on AI automation, CRM follow-up and AI assistants.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <atom:link href="https://lemautomator.work/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>n8n vs Make vs Zapier: how to choose</title>
+      <link>https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html</link>
+      <guid isPermaLink="true">https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+      <author>lemuelduyag@gmail.com (Lemuel Duyag)</author>
+      <description>A practical way to choose between n8n, Make.com and Zapier: pricing models, self-hosting, workflow complexity and when each tool is the right call.</description>
+    </item>
+    <item>
+      <title>Automate lead follow-up in GoHighLevel: a speed-to-lead playbook</title>
+      <link>https://lemautomator.work/blog/automate-lead-follow-up-gohighlevel.html</link>
+      <guid isPermaLink="true">https://lemautomator.work/blog/automate-lead-follow-up-gohighlevel.html</guid>
+      <pubDate>Fri, 20 Nov 2026 08:00:00 GMT</pubDate>
+      <author>lemuelduyag@gmail.com (Lemuel Duyag)</author>
+      <description>A practical playbook for fast lead follow-up in GoHighLevel: instant replies, a short sequence, stop conditions, pipeline stages and what to measure.</description>
+    </item>
+    <item>
+      <title>When a RAG assistant is worth it for a small business</title>
+      <link>https://lemautomator.work/blog/when-to-use-rag.html</link>
+      <guid isPermaLink="true">https://lemautomator.work/blog/when-to-use-rag.html</guid>
+      <pubDate>Fri, 06 Nov 2026 08:00:00 GMT</pubDate>
+      <author>lemuelduyag@gmail.com (Lemuel Duyag)</author>
+      <description>RAG lets an AI assistant answer from your own documents. Learn when it is worth building for an SMB, and when search, an FAQ page or a plain chatbot is enough.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,17 @@
+/* Templates page only. Reuses tokens from styles.css. */
+.visually-hidden-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.card-link .btn { margin-top: auto; align-self: flex-start; }
+.card-link { display: flex; flex-direction: column; gap: 10px; }
+.tpl-form-wrap { margin-top: 40px; padding: 28px; border-radius: 20px; }
+.tpl-form { display: grid; gap: 16px; max-width: 560px; }
+.tpl-field { display: grid; gap: 6px; }
+.tpl-field label { font-size: 14px; color: var(--ink-2); }
+.tpl-field input, .tpl-field select { padding: 13px 16px; border-radius: 13px; background: rgba(255,255,255,.03); border: 1px solid var(--line); color: var(--ink); font: inherit; font-size: 14.5px; }
+.tpl-field select option { background: #0a0b14; }
+.tpl-field input:focus-visible, .tpl-field select:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; border-color: rgba(108,92,255,.5); }
+.tpl-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--ink-2); }
+.tpl-consent input { margin-top: 4px; accent-color: #6c5cff; }
+.tpl-consent a { text-decoration: underline; }
+.tpl-form button:focus-visible, .card-link .btn:focus-visible, .tpl-consent input:focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; }
+.tpl-form .btn { justify-self: start; }
+.cta-band { margin-top: 40px; }

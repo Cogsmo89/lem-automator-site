@@ -1,0 +1,229 @@
+<!doctype html>
+<!-- DRAFT: review before publishing -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0b14" />
+  <title>When a RAG assistant is worth it for a small business | Lem Automator</title>
+  <meta name="description" content="RAG lets an AI assistant answer from your own documents. Learn when it is worth building for an SMB, and when search, an FAQ page or a plain chatbot is enough." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://lemautomator.work/blog/when-to-use-rag.html" />
+  <link rel="alternate" type="application/rss+xml" title="Lem Automator insights" href="https://lemautomator.work/blog/feed.xml" />
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=20261204" />
+  <link rel="stylesheet" href="/pages.css?v=20261204" />
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Lem Automator" />
+  <meta property="og:title" content="When a RAG assistant is worth it for a small business | Lem Automator" />
+  <meta property="og:description" content="RAG lets an AI assistant answer from your own documents. Learn when it is worth building for an SMB, and when search, an FAQ page or a plain chatbot is enough." />
+  <meta property="og:url" content="https://lemautomator.work/blog/when-to-use-rag.html" />
+  <meta property="og:image" content="https://lemautomator.work/images/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://lemautomator.work/images/og-card.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "When a RAG assistant is worth it for a small business",
+      "description": "RAG lets an AI assistant answer from your own documents. Learn when it is worth building for an SMB, and when search, an FAQ page or a plain chatbot is enough.",
+      "url": "https://lemautomator.work/blog/when-to-use-rag.html",
+      "mainEntityOfPage": "https://lemautomator.work/blog/when-to-use-rag.html",
+      "datePublished": "2026-11-06",
+      "dateModified": "2026-11-06",
+      "inLanguage": "en",
+      "image": "https://lemautomator.work/images/og-card.jpg",
+      "keywords": "RAG, AI assistants, Knowledge base",
+      "author": {"@type": "Person", "@id": "https://lemautomator.work/#lemuel", "name": "Lemuel Duyag", "url": "https://lemautomator.work/"},
+      "publisher": {"@type": "Person", "@id": "https://lemautomator.work/#lemuel", "name": "Lemuel Duyag", "url": "https://lemautomator.work/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lemautomator.work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lemautomator.work/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "When a RAG assistant is worth it for a small business",
+          "item": "https://lemautomator.work/blog/when-to-use-rag.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="bg">
+    <div class="grid"></div>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+    <div class="noise"></div>
+  </div>
+  <header class="nav glass">
+    <a href="/" class="brand" aria-label="Lem Automator home">
+      <img src="/images/logo.png" alt="LemAutomator" class="brand-logo" width="718" height="200" />
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#services">Services</a>
+      <a href="/#about">About</a>
+      <a href="/#stack">Stack</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/blog">Blog</a>
+      <a href="/templates">Templates</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <a href="/#book" class="btn btn-primary nav-cta">Book a meeting →</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <main id="top" class="page page-narrow">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog">Blog</a></li><li aria-current="page">When a RAG assistant is worth it for a small business</li></ol></nav>
+    <article>
+      <header class="page-hero">
+        <p class="eyebrow">Insights</p>
+        <h1>When a RAG assistant is worth it for a small business</h1>
+        <p class="lede">Retrieval-augmented generation is useful, but it is not the first thing most small businesses should build. Here is how to tell if you need it.</p>
+        <p class="page-meta">By <a href="/#about">Lemuel Duyag</a> · <time datetime="2026-11-06">November 6, 2026</time> · 8 min read · RAG · Supabase · OpenAI</p>
+      </header>
+      <nav class="glass" aria-label="Table of contents" style="padding:18px 22px;margin-bottom:28px">
+        <h2 style="font-size:15px;margin:0 0 8px">On this page</h2>
+        <ol style="margin:0;padding-left:20px">
+          <li><a href="#what">What RAG does</a></li>
+          <li><a href="#simpler">Simpler options to try first</a></li>
+          <li><a href="#worth">Signs RAG is worth it</a></li>
+          <li><a href="#pitfalls">Where RAG projects go wrong</a></li>
+          <li><a href="#stack">A typical build</a></li>
+          <li><a href="#start">How to start small</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+<h2 id="what">What RAG does</h2>
+<p>RAG stands for retrieval-augmented generation. When someone asks a question, the system first searches your own documents for relevant passages, then gives those passages to a language model so it can write an answer grounded in them. The model does not need to be retrained on your data, and you can update the answers by updating the documents.</p>
+<p>The goal is an assistant that answers from your policies, product details or procedures, and can point to where the answer came from.</p>
+
+<h2 id="simpler">Simpler options to try first</h2>
+<ul>
+<li><strong>A good FAQ page or help page.</strong> If twenty questions cover most of what people ask, write the twenty answers.</li>
+<li><strong>Site or document search.</strong> If people just need to find the right file, keyword search may be enough.</li>
+<li><strong>A scripted chatbot with buttons.</strong> For booking, order status or a fixed menu of choices, rules beat a language model on cost and predictability.</li>
+<li><strong>Pasting a small document into the prompt.</strong> If the entire knowledge base fits in a single prompt, you may not need a retrieval step at all. Check current model context limits and costs for your volume.</li>
+</ul>
+
+<h2 id="worth">Signs RAG is worth it</h2>
+<ul>
+<li>You have a lot of documents, such as SOPs, contracts, product manuals or past tickets, and people waste time searching them.</li>
+<li>Questions are varied and phrased in many ways, so a fixed FAQ cannot cover them.</li>
+<li>The content changes often, and keeping a separate FAQ in sync is a chore.</li>
+<li>Staff ask the same internal questions repeatedly, and the answers already exist somewhere.</li>
+<li>A wrong answer is costly enough that you want sources shown, so a human can verify.</li>
+</ul>
+<p>Internal use is usually the safer first project. Staff can spot a bad answer and report it. A public-facing assistant needs more testing and guardrails.</p>
+
+<h2 id="pitfalls">Where RAG projects go wrong</h2>
+<ul>
+<li><strong>Messy source documents.</strong> Outdated, duplicate or contradictory files produce outdated, duplicate or contradictory answers. Clean-up is often most of the work.</li>
+<li><strong>Poor chunking.</strong> If documents are split in the wrong places, the search retrieves fragments that lack the context needed to answer.</li>
+<li><strong>No fallback.</strong> The assistant should say it does not know when retrieval finds nothing relevant, and offer a way to reach a person.</li>
+<li><strong>No testing.</strong> Write a set of real questions with known answers and rerun them after every change.</li>
+<li><strong>Access control ignored.</strong> If some documents are for managers only, the retrieval layer must respect that, not just the interface.</li>
+</ul>
+
+<h2 id="stack">A typical build</h2>
+<p>A common setup is documents loaded into a vector store such as Supabase with pgvector, embeddings from an AI provider, and an orchestration workflow in n8n that handles the question, retrieval and answer. It can sit behind a chat widget, Slack or WhatsApp. I built an internal knowledge assistant on this pattern; see the <a href="/#work">work section</a>. For help picking the workflow tool, read <a href="/blog/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier</a>.</p>
+
+<h2 id="start">How to start small</h2>
+<ol>
+<li>Pick one team and one document set, such as support procedures.</li>
+<li>List thirty real questions people ask, with the correct answers.</li>
+<li>Build the assistant, run the questions, and read every wrong answer to find the cause.</li>
+<li>Release to a small group with a feedback button.</li>
+<li>Expand only after the answers hold up.</li>
+</ol>
+<p>If you are weighing RAG against something simpler, <a href="/#book">book a call</a> and bring a sample of your documents. I will tell you honestly whether it is worth building.</p>
+      </div>
+    </article>
+    <section class="section" aria-labelledby="related-h">
+      <h2 id="related-h">Related posts</h2>
+      <ul class="card-grid">
+        <li>
+          <a class="card-link glass" href="/blog/n8n-vs-make-vs-zapier.html">
+            <h3>n8n vs Make vs Zapier: how to choose</h3>
+            <p>All three can connect your apps. They differ in how they charge, how much logic they handle, and who has to maintain the result. Here is how I decide.</p>
+            <span class="card-more">Read more →</span>
+          </a>
+        </li>
+        <li>
+          <a class="card-link glass" href="/blog/automate-lead-follow-up-gohighlevel.html">
+            <h3>Automate lead follow-up in GoHighLevel: a speed-to-lead playbook</h3>
+            <p>Most small businesses lose leads to slow replies, not bad marketing. This is the follow-up setup I build in GoHighLevel, step by step.</p>
+            <span class="card-more">Read more →</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <aside class="cta-band glass" aria-label="Book a meeting">
+      <div>
+        <h2>Want this working in your business?</h2>
+        <p class="muted">Tell me what you want to automate and I will suggest a plan.</p>
+      </div>
+      <a href="/#book" class="btn btn-primary">Book a meeting →</a>
+    </aside>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <img src="/images/logo.png" alt="LemAutomator" class="brand-logo" width="718" height="200" />
+      </div>
+      <p class="muted">© <span id="year"></span> Lemuel Duyag · Lemuel Devsigns. All rights reserved.</p>
+      <div class="foot-links">
+        <a href="/#services">Services</a>
+        <a href="/#about">About</a>
+        <a href="/blog">Blog</a>
+        <a href="/work">Case studies</a>
+        <a href="/templates">Templates</a>
+        <a href="/claude">Claude</a>
+        <a href="/ai">AI</a>
+        <a href="/n8n">n8n</a>
+        <a href="/make">Make</a>
+        <a href="/zapier">Zapier</a>
+        <a href="/gohighlevel">GoHighLevel</a>
+        <a href="/#contact">Contact</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/cookies.html">Cookies</a>
+        <span class="foot-sep">·</span>
+        <a href="https://www.facebook.com/raymond.penyafort.3" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        <a href="https://x.com/lemuelduyag1" target="_blank" rel="noopener" aria-label="X">X</a>
+        <a href="https://www.instagram.com/lemuelcreativity/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://www.linkedin.com/in/lemuel-duyag-455935b7/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://wa.me/639099823972" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/script.js?v=20261204" defer></script>
+</body>
+</html>

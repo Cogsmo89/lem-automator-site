@@ -203,6 +203,7 @@ function scoreContent({ name, email, message, phone }) {
 
 module.exports = {
   clientIp,
+  ipPrefix,
   originAllowed,
   issueToken,
   verifyToken,

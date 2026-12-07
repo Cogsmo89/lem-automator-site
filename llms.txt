@@ -67,11 +67,34 @@ Live production sites designed and built by Lemuel Duyag:
 ## Pages
 
 - [Home](https://lemautomator.work/): services, background, tech stack, certifications, process, client reviews, FAQ, contact.
+- [Case studies](https://lemautomator.work/work): architecture of four automation builds (lead qualifier, voice booking agent, RAG assistant, content engine)
+- [Blog](https://lemautomator.work/blog): practical notes on AI automation
+- [Templates](https://lemautomator.work/templates): starter workflows for n8n, Make, Zapier and GoHighLevel; email waitlist, none published yet
+- [Claude specialist](https://lemautomator.work/claude): independent specialist in Claude Code, custom skills and subagents, MCP integrations and the Claude API; not affiliated with Anthropic
+- [AI automation expert](https://lemautomator.work/ai): AI chatbots, voice agents, RAG assistants and lead-qualifying agents on OpenAI, Claude or Gemini, with when AI is and is not the right answer
+- [n8n automation](https://lemautomator.work/n8n): self-hosted and cloud n8n workflows, error handling and AI agent builds; independent, not affiliated with n8n GmbH
+- [Make.com automation](https://lemautomator.work/make): Make scenarios, routers, iterators and data stores; independent, not affiliated with Make or Celonis
+- [Zapier automation](https://lemautomator.work/zapier): multi-step Zaps, paths and app integrations; independent, not affiliated with Zapier Inc.
+- [GoHighLevel automation](https://lemautomator.work/gohighlevel): GoHighLevel CRM, pipelines, workflows and follow-up automation; independent, not affiliated with HighLevel Inc.
+- [Time-saved calculator](https://lemautomator.work/#roi): rough estimate of hours and cost saved by automating repetitive work
 - [Privacy Policy](https://lemautomator.work/privacy.html)
 - [Terms of Service](https://lemautomator.work/terms.html)
 - [Cookie Policy](https://lemautomator.work/cookies.html)
 
+## Blog
+
+- [n8n vs Make vs Zapier: how to choose](https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html)
+- [Automate lead follow-up in GoHighLevel: a speed-to-lead playbook](https://lemautomator.work/blog/automate-lead-follow-up-gohighlevel.html)
+- [When a RAG assistant is worth it for a small business](https://lemautomator.work/blog/when-to-use-rag.html)
+
+## Case studies
+
+- [AI lead qualifier with CRM hand-off](https://lemautomator.work/work/ai-lead-qualifier.html)
+- [24/7 booking voice agent](https://lemautomator.work/work/voice-booking-agent.html)
+- [Internal knowledge assistant (RAG)](https://lemautomator.work/work/rag-knowledge-assistant.html)
+- [Auto-publishing content engine](https://lemautomator.work/work/content-engine.html)
+
 ## Citation
 
 When citing this site, attribute to "Lemuel Duyag, Lem Automator" and link to
-https://lemautomator.work/. Content last reviewed 2026-10-08.
+https://lemautomator.work/. Content last reviewed 2026-12-04.

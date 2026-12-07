@@ -1,0 +1,8 @@
+/* Claude specialist page only. Extends pages.css. */
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.page section:not(.cta-band) + section { margin-top: 56px; }
+.page section.prose + section[aria-label] { margin-top: 24px; }
+.prose-list { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 6px; }
+.prose-list li { position: relative; padding-left: 18px; font-size: 13px; color: var(--muted); }
+.prose-list li::before { content: "→"; position: absolute; left: 0; color: var(--citron); }
+.fineprint { margin-top: 28px; font-size: 13px; }

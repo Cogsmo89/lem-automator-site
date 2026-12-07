@@ -4,7 +4,7 @@
   --bg-2: #0a0c17;
   --ink: #edeef7;
   --ink-2: #a7adc4;
-  --muted: #6f7591;
+  --muted: #8189a6;
   --line: rgba(255, 255, 255, 0.07);
   --line-2: rgba(255, 255, 255, 0.14);
   --glass: rgba(255, 255, 255, 0.04);
@@ -1144,3 +1144,15 @@ p  { color: var(--ink-2); margin: 0; }
       radial-gradient(120% 70% at 50% 34%, transparent 20%, rgba(6, 7, 16, 0.55) 100%);
   }
 }
+
+/* Nav fits 9 links between the mobile cutoff and wide desktop */
+@media (min-width: 821px) and (max-width: 1120px) {
+  .nav-links a { padding: 8px 9px; font-size: 13.5px; }
+  .nav-links a::after { left: 9px; right: 9px; }
+}
+
+a.work { display: block; color: inherit; text-decoration: none; }
+
+/* Stack chip: whole card clickable via the name link */
+.chip a { color: inherit; }
+.chip a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }

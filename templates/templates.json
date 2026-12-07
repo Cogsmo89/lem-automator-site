@@ -1,0 +1,8 @@
+[
+  { "id": "ai-lead-qualifier-ghl", "title": "AI lead qualifier with GoHighLevel hand-off", "platform": "n8n", "summary": "Scores an inbound lead with an LLM, then creates or updates the contact in GoHighLevel with the score and a short note.", "difficulty": "Intermediate", "status": "coming-soon", "file": null },
+  { "id": "speed-to-lead-followup", "title": "Speed-to-lead SMS and email follow-up", "platform": "GHL", "summary": "Sends an instant text and email when a new lead arrives, then stops the sequence as soon as they reply or book.", "difficulty": "Beginner", "status": "coming-soon", "file": null },
+  { "id": "missed-call-text-back", "title": "Missed-call text-back", "platform": "GHL", "summary": "Texts a caller within seconds of a missed call and offers a booking link.", "difficulty": "Beginner", "status": "coming-soon", "file": null },
+  { "id": "google-review-request", "title": "Google review request", "platform": "Zapier", "summary": "After a job is marked complete, asks the customer for a Google review and sends one reminder if they have not responded.", "difficulty": "Beginner", "status": "coming-soon", "file": null },
+  { "id": "rag-faq-bot-starter", "title": "RAG FAQ bot starter", "platform": "n8n", "summary": "Answers questions from your own documents using a vector store, and says so when it does not know.", "difficulty": "Advanced", "status": "coming-soon", "file": null },
+  { "id": "content-repurposing-pipeline", "title": "Content repurposing pipeline", "platform": "Make", "summary": "Takes one long video or article and prepares short posts for scheduling in Buffer.", "difficulty": "Intermediate", "status": "coming-soon", "file": null }
+]
