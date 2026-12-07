@@ -136,6 +136,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lemautomator.work/about</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lemautomator.work/ai-automation-philippines</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>

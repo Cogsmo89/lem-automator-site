@@ -76,6 +76,7 @@ Live production sites designed and built by Lemuel Duyag:
 - [Make.com automation](https://lemautomator.work/make): Make scenarios, routers, iterators and data stores; independent, not affiliated with Make or Celonis
 - [Zapier automation](https://lemautomator.work/zapier): multi-step Zaps, paths and app integrations; independent, not affiliated with Zapier Inc.
 - [GoHighLevel automation](https://lemautomator.work/gohighlevel): GoHighLevel CRM, pipelines, workflows and follow-up automation; independent, not affiliated with HighLevel Inc.
+- [About Lemuel Duyag](https://lemautomator.work/about): my story, how I work, certifications, community photos, client quotes and where to find me
 - [AI automation in the Philippines](https://lemautomator.work/ai-automation-philippines): working hours and time zones, what I build, and how projects run for clients worldwide
 - [Full stack developer](https://lemautomator.work/full-stack): websites, React and Next.js apps, Node.js and serverless APIs and Supabase data layers, with automation and AI built on top
 - [Industries](https://lemautomator.work/industries): automation by industry, with pages for law firms, HVAC companies and home care
