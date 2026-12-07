@@ -76,6 +76,11 @@ Live production sites designed and built by Lemuel Duyag:
 - [Make.com automation](https://lemautomator.work/make): Make scenarios, routers, iterators and data stores; independent, not affiliated with Make or Celonis
 - [Zapier automation](https://lemautomator.work/zapier): multi-step Zaps, paths and app integrations; independent, not affiliated with Zapier Inc.
 - [GoHighLevel automation](https://lemautomator.work/gohighlevel): GoHighLevel CRM, pipelines, workflows and follow-up automation; independent, not affiliated with HighLevel Inc.
+- [Full stack developer](https://lemautomator.work/full-stack): websites, React and Next.js apps, Node.js and serverless APIs and Supabase data layers, with automation and AI built on top
+- [Industries](https://lemautomator.work/industries): automation by industry, with pages for law firms, HVAC companies and home care
+- [Law firms](https://lemautomator.work/industries/law-firms): intake, consultation booking, missed-call follow-up and document requests; not legal advice
+- [HVAC companies](https://lemautomator.work/industries/hvac): missed-call text-back, speed-to-lead, booking, estimate follow-up and service-plan reminders
+- [Home care](https://lemautomator.work/industries/home-care): family inquiry intake, tour booking, caregiver screening, shift reminders and family updates
 - [Time-saved calculator](https://lemautomator.work/#roi): rough estimate of hours and cost saved by automating repetitive work
 - [Privacy Policy](https://lemautomator.work/privacy.html)
 - [Terms of Service](https://lemautomator.work/terms.html)
