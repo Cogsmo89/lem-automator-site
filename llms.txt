@@ -76,8 +76,8 @@ Live production sites designed and built by Lemuel Duyag:
 - [Make.com automation](https://lemautomator.work/make): Make scenarios, routers, iterators and data stores; independent, not affiliated with Make or Celonis
 - [Zapier automation](https://lemautomator.work/zapier): multi-step Zaps, paths and app integrations; independent, not affiliated with Zapier Inc.
 - [GoHighLevel automation](https://lemautomator.work/gohighlevel): GoHighLevel CRM, pipelines, workflows and follow-up automation; independent, not affiliated with HighLevel Inc.
-- [About Lemuel Duyag](https://lemautomator.work/about): my story, how I work, certifications, community photos, client quotes and where to find me
-- [AI automation in the Philippines](https://lemautomator.work/ai-automation-philippines): working hours and time zones, what I build, and how projects run for clients worldwide
+- [About Lemuel Duyag](https://lemautomator.work/about): Lemuel Duyag's story, how he works, certifications, community photos, client quotes and where to find me
+- [AI automation in the Philippines](https://lemautomator.work/ai-automation-philippines): working hours and time zones, what he builds, and how projects run for clients worldwide
 - [Full stack developer](https://lemautomator.work/full-stack): websites, React and Next.js apps, Node.js and serverless APIs and Supabase data layers, with automation and AI built on top
 - [Industries](https://lemautomator.work/industries): automation by industry, with pages for law firms, HVAC companies and home care
 - [Law firms](https://lemautomator.work/industries/law-firms): intake, consultation booking, missed-call follow-up and document requests; not legal advice
@@ -93,6 +93,7 @@ Live production sites designed and built by Lemuel Duyag:
 - [n8n vs Make vs Zapier: how to choose](https://lemautomator.work/blog/n8n-vs-make-vs-zapier.html)
 - [Automate lead follow-up in GoHighLevel: a speed-to-lead playbook](https://lemautomator.work/blog/automate-lead-follow-up-gohighlevel.html)
 - [When a RAG assistant is worth it for a small business](https://lemautomator.work/blog/when-to-use-rag.html)
+- [RSS feed](https://lemautomator.work/blog/feed.xml): new posts
 
 ## Case studies
 
@@ -104,4 +105,4 @@ Live production sites designed and built by Lemuel Duyag:
 ## Citation
 
 When citing this site, attribute to "Lemuel Duyag, Lem Automator" and link to
-https://lemautomator.work/. Content last reviewed 2026-12-04.
+https://lemautomator.work/. Content last reviewed 2026-12-10.

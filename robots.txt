@@ -6,7 +6,7 @@ Allow: /
 
 # --- AI answer engines & assistants -------------------------------------
 # Explicitly welcomed so this site can be retrieved and cited in AI answers.
-# Remove any block below to stop that crawler.
+# Change Allow to Disallow under a crawler to block it.
 
 # OpenAI
 User-agent: OAI-SearchBot

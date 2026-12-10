@@ -9,8 +9,8 @@
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <link rel="canonical" href="https://lemautomator.work/blog/when-to-use-rag.html" />
   <link rel="alternate" type="application/rss+xml" title="Lem Automator insights" href="https://lemautomator.work/blog/feed.xml" />
-  <link rel="icon" type="image/png" href="/images/favicon.png" />
-  <link rel="apple-touch-icon" href="/images/favicon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
@@ -42,7 +42,7 @@
       "inLanguage": "en",
       "image": "https://lemautomator.work/images/og-card.jpg",
       "keywords": "RAG, AI assistants, Knowledge base",
-      "author": {"@type": "Person", "@id": "https://lemautomator.work/#lemuel", "name": "Lemuel Duyag", "url": "https://lemautomator.work/about"},
+      "author": {"@type": "Person", "@id": "https://lemautomator.work/#lemuel", "name": "Lemuel Duyag", "url": "https://lemautomator.work/"},
       "publisher": {"@type": "Person", "@id": "https://lemautomator.work/#lemuel", "name": "Lemuel Duyag", "url": "https://lemautomator.work/"}
     },
     {
@@ -122,7 +122,7 @@
       <div class="prose">
 <h2 id="what">What RAG does</h2>
 <p>RAG stands for retrieval-augmented generation. When someone asks a question, the system first searches your own documents for relevant passages, then gives those passages to a language model so it can write an answer grounded in them. The model does not need to be retrained on your data, and you can update the answers by updating the documents.</p>
-<p>The goal is an assistant that answers from your policies, product details or procedures, and can point to where the answer came from.</p>
+<p>The goal is an assistant that answers from your policies, product details or procedures, and can point to where the answer came from. This is the kind of <a href="/ai">AI automation</a> I build for small businesses.</p>
 
 <h2 id="simpler">Simpler options to try first</h2>
 <ul>
@@ -152,7 +152,7 @@
 </ul>
 
 <h2 id="stack">A typical build</h2>
-<p>A common setup is documents loaded into a vector store such as Supabase with pgvector, embeddings from an AI provider, and an orchestration workflow in n8n that handles the question, retrieval and answer. It can sit behind a chat widget, Slack or WhatsApp. I built an internal knowledge assistant on this pattern; see the <a href="/#work">work section</a>. For help picking the workflow tool, read <a href="/blog/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier</a>.</p>
+<p>A common setup is documents loaded into a vector store such as Supabase with pgvector, embeddings from an AI provider, and an orchestration workflow in n8n that handles the question, retrieval and answer. It can sit behind a chat widget, Slack or WhatsApp. I built an internal knowledge assistant on this pattern; see <a href="/work/rag-knowledge-assistant.html">the internal knowledge assistant case study</a>. For help picking the workflow tool, read <a href="/blog/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier</a>.</p>
 
 <h2 id="start">How to start small</h2>
 <ol>
